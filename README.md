@@ -6,7 +6,7 @@ viebBook is a reader and study app for your school textbooks on Mac, Windows and
 exercises, take notes, and learn with flash cards and mock exams.
 
 Mac and Android installers are published in [viebBook-updates](https://github.com/the-shoemaker/viebBook-updates/releases),
-the Windows setup in [vieBook-Updater-W11](https://github.com/AbbadonTRD/vieBook-Updater-W11/releases).
+the Windows setup in [viebBook-Updater-W11](https://github.com/AbbadonTRD/viebBook-Updater-W11/releases).
 The application source is not part of this repository.
 
 ## The site

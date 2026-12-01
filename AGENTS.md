@@ -21,7 +21,6 @@ The site is plain HTML and CSS in `site/`. Keep it that way: no framework, no bu
 ## Buttons
 
 A button that leads somewhere (another page, a download, a place further down) is a link card (`.link-card` in
-`site/style.css` and `site/shared.css`): the app icons at the start, a name over one short line, and a plain arrow at the
-end, never a round button (down for a place on the page, right for another page; `.primary` gives the main action a
-firmer edge).
+`site/style.css` and `site/shared.css`): the app icons at the start, a name over one short line, and no arrow
+or round button (`.primary` gives the main action a firmer edge).
 Do not add other button looks for these.
