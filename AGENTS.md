@@ -1,9 +1,19 @@
-<!-- BEGIN:nextjs-agent-rules -->
+# Notes for agents
 
-## This is NOT the Next.js you know
+The site is plain HTML and CSS in `site/`. Keep it that way: no framework, no build, no web fonts. Read NEVER.md first.
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+## Design journeys: every version is a before/after
 
-This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
-
-<!-- END:nextjs-agent-rules -->
+- Each version chapter of a design journey (Windows 2.8.1 onward, and every later version) shows its change as a
+  before/after wipe of the **same screen**: the line runs from left to right as you scroll and the new picture fills in
+  behind it; the labels ride with the line («Nachher» left of it, «Vorher» right of it) and step aside when there is no
+  room, so they never overlap. A handle drags or moves with the arrow keys. Use the `.frame.wipe` markup in `site/design-journey/windows/index.html`
+  (tags «Vorher» / «Nachher», or the two states' names when a chapter compares two options).
+- The before picture comes from the app as it was just before the change, the after from the version itself. Render
+  both from the real UI with the app repo's mocked harness (`scripts/ui/audit-buttons.js`): extract
+  `windows/app/ui` from the parent of the change's first commit and from the version, open the same screen with the
+  same data, and save both at 1280 × 820. Never stand in a different screen or a mock-up as the before.
+- Motion stays live where it matters: an animation (the composer's edge, a progress fill) is rebuilt in HTML and CSS,
+  not shown as a GIF. A behaviour that needs a pointer (the sidebar sliding in at the window's edge) is a short
+  recording of the real app with a visible pointer and test data, in light and dark, playing only while it is shown.
+- Maintainers appear as profiles: their GitHub picture (stored under `site/img/maintainers/`), name and handle.

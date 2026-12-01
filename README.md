@@ -1,21 +1,21 @@
 # viebBook website
 
-Source of the public viebBook page: a Next.js app exported as static HTML and served with GitHub Pages
-at https://viebcollectiev.github.io/viebBook-site/.
+Source of the public viebBook page, served with GitHub Pages at https://viebcollectiev.github.io/viebBook-site/.
 
-viebBook is a reader and study app for your school textbooks on Mac and Android: read offline, solve
+viebBook is a reader and study app for your school textbooks on Mac, Windows and Android: read offline, solve
 exercises, take notes, and learn with flash cards and mock exams.
 
-Installers are published in [viebBook-updates](https://github.com/the-shoemaker/viebBook-updates/releases).
+Mac and Android installers are published in [viebBook-updates](https://github.com/the-shoemaker/viebBook-updates/releases),
+the Windows setup in [vieBook-Updater-W11](https://github.com/AbbadonTRD/vieBook-Updater-W11/releases).
 The application source is not part of this repository.
 
-## Develop
+## The site
 
-```sh
-npm install
-PAGES_BASE_PATH="" npm run dev
-```
+Plain HTML, CSS and one small script in `site/`, no framework and no build:
 
-Page copy lives in `lib/content.ts`, the page in `app/page.tsx`. Pushing to `main` builds and deploys
-through `.github/workflows/pages.yml`. The site is served under `/viebBook-site`; set `PAGES_BASE_PATH`
-to change that.
+- `site/index.html`, `site/style.css`, `site/site.js`: the main page
+- `site/design-journey/`: the design journeys for macOS and Windows, one self-contained page each
+- `site/shots/`: real screenshots of the apps; `site/icons/`: Ionicons (MIT) used as masks
+
+Open `site/index.html` in a browser, or serve the folder (`python3 -m http.server -d site`). Pushing to `main`
+publishes `site/` through `.github/workflows/pages.yml`. Before adding anything, read [NEVER.md](NEVER.md).
