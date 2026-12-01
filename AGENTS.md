@@ -17,3 +17,10 @@ The site is plain HTML and CSS in `site/`. Keep it that way: no framework, no bu
   not shown as a GIF. A behaviour that needs a pointer (the sidebar sliding in at the window's edge) is a short
   recording of the real app with a visible pointer and test data, in light and dark, playing only while it is shown.
 - Maintainers appear as profiles: their GitHub picture (stored under `site/img/maintainers/`), name and handle.
+
+## Buttons
+
+A button that leads somewhere (another page, a download, a place further down) is a link card (`.link-card` in
+`site/style.css` and `site/shared.css`): the app icons at the start, a name over one short line, and a round arrow
+at the end (down for a place on the page, right for another page; `.primary` fills the arrow for the main action).
+Do not add other button looks for these.
