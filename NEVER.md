@@ -28,5 +28,7 @@ section against this list before it goes live.
 - **No framework for a static page.** The page has no state worth React. Next.js 16, Tailwind and a build step for one
   page, plus Google Fonts fetched at build time, are more moving parts than content.
 - **No web fonts.** The system font is the app's font on every platform.
+- **Never Inter.** No Inter, Inter Tight, Inter Display or any other Inter cut: not as the font, not in a fallback
+  stack.
 - **No hidden platform.** Every download the app has is on the page (Mac, Windows, Android), each linking to its own
   release channel.
