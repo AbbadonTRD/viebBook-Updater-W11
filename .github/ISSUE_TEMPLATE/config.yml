@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Frage stellen
+    url: https://github.com/AbbadonTRD/viebBook-Updater-W11/discussions/new?category=q-a
+    about: Du weisst nicht, wie etwas geht, oder brauchst Hilfe beim Installieren.
+  - name: Idee vorschlagen
+    url: https://github.com/AbbadonTRD/viebBook-Updater-W11/discussions/new?category=ideas
+    about: Dir fehlt etwas beim Lernen.
+  - name: Sicherheitslücke
+    url: https://github.com/AbbadonTRD/viebBook-Updater-W11/security/advisories/new
+    about: Nur wer das Projekt betreut, sieht es.
